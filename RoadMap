@@ -1,0 +1,59 @@
+why to learn react ?
+    -> hype, job, trend, build UI
+    -> makes easy to manage & build complex front end
+
+when should i learn react ?
+    -> After mastering JS
+    -> most project don't need react in initial phase
+
+why react was created
+    -> Ghost message problem
+                            No consistancy in UI
++----------------------------------------------------+
+| facebook                                  (O) (D)  |
++----------------------------------------------------+
+|                                                    |
+|                                                    |
+|                                                    |
+|                          +------------------+      |
+|                          |   Chat   | Hits |       |
+|                          +------------------+      |
+|                                                    |
++----------------------------------------------------+
+
+State -> JS     & UI -> DOM    (syncing problem)
+    khan Academy -> Unsplash (Adopted)
+
+Don't learn React if:
+    -> you don't know how JS works OR DOM works
+
+React learnig Process
+    -> go in- depth               -> by making projects   
+        |                            (one topic at a time)
+        V                                   |
+    Babel, fibre Virtual Dom                V
+    diff algo, hydration           Todo, calculator, Github Api
+
+React is a Library
+    -> framework Vs Library     
+
+Topics to learn
+    -> core of React (state or UI manipulation, JSx)    
+    -> component Reusability
+    -> Reusing of Component(props)
+    -> How to propagate change (hooks)
+
+Additional Addon to React
+    -> Router (React don't have Router)  
+    -> State management (React don't have state management)
+        -> Redux, Redux toolkit, zustand, context API
+    -> class based component
+        ->legacy code
+    -> BAAS Apps (Backend AS a Service)
+        -> Social media clone, e-commerce App ......
+
+After React 
+    -> React is not a complete solution in most case
+        -> no SEO, browser Render of Js, no routing
+    -> Frame work
+        -> Next JS, Gatsby, Remix
